@@ -1,0 +1,1192 @@
+[
+ {
+  "E1": {
+   "Fixed 5 s window (baseline)": {
+    "det_rate": 1.0,
+    "fpr": 0.03428571428571429,
+    "lost_mean": 103.048,
+    "lost_median": 114.0,
+    "delay_median": 4.942018391213362,
+    "per_benign": {
+     "editor": 0.1,
+     "compiler": 0.05263157894736842,
+     "archiver": 0.0,
+     "media_export": 0.09523809523809523,
+     "backup_copy": 0.0,
+     "av_scan": 0.0,
+     "sync_client": 0.0,
+     "encrypted_backup": 0.0,
+     "file_vault": 0.07692307692307693
+    },
+    "per_ransom": {
+     "fast_full": 166.94736842105263,
+     "partial": 127.69565217391305,
+     "slow_throttled": 1.0,
+     "delayed_start": 69.4,
+     "copy_delete": 109.72727272727273,
+     "encoded": 124.19047619047619
+    }
+   },
+   "Event window K=25, raw alarm": {
+    "det_rate": 1.0,
+    "fpr": 0.13142857142857142,
+    "lost_mean": 6.504,
+    "lost_median": 7.0,
+    "delay_median": 0.2240605737083854,
+    "per_benign": {
+     "editor": 0.0,
+     "compiler": 0.5789473684210527,
+     "archiver": 0.0,
+     "media_export": 0.0,
+     "backup_copy": 0.0,
+     "av_scan": 0.0,
+     "sync_client": 0.0,
+     "encrypted_backup": 0.0,
+     "file_vault": 0.9230769230769231
+    },
+    "per_ransom": {
+     "fast_full": 6.947368421052632,
+     "partial": 8.521739130434783,
+     "slow_throttled": 7.2,
+     "delayed_start": 3.8,
+     "copy_delete": 4.545454545454546,
+     "encoded": 8.666666666666666
+    }
+   },
+   "Event window K=25 + EWMA/persistence (proposed)": {
+    "det_rate": 1.0,
+    "fpr": 0.06285714285714286,
+    "lost_mean": 10.848,
+    "lost_median": 11.0,
+    "delay_median": 0.43760249018062325,
+    "per_benign": {
+     "editor": 0.0,
+     "compiler": 0.05263157894736842,
+     "archiver": 0.0,
+     "media_export": 0.0,
+     "backup_copy": 0.0,
+     "av_scan": 0.0,
+     "sync_client": 0.0,
+     "encrypted_backup": 0.0,
+     "file_vault": 0.7692307692307693
+    },
+    "per_ransom": {
+     "fast_full": 10.105263157894736,
+     "partial": 12.26086956521739,
+     "slow_throttled": 10.533333333333333,
+     "delayed_start": 12.6,
+     "copy_delete": 6.7727272727272725,
+     "encoded": 12.380952380952381
+    }
+   },
+   "Proposed without pairing features (ablation)": {
+    "det_rate": 1.0,
+    "fpr": 0.03428571428571429,
+    "lost_mean": 11.16,
+    "lost_median": 11.0,
+    "delay_median": 0.43981059819326856,
+    "per_benign": {
+     "editor": 0.0,
+     "compiler": 0.0,
+     "archiver": 0.0,
+     "media_export": 0.0,
+     "backup_copy": 0.0,
+     "av_scan": 0.0,
+     "sync_client": 0.0,
+     "encrypted_backup": 0.0,
+     "file_vault": 0.46153846153846156
+    },
+    "per_ransom": {
+     "fast_full": 10.105263157894736,
+     "partial": 12.26086956521739,
+     "slow_throttled": 10.533333333333333,
+     "delayed_start": 14.0,
+     "copy_delete": 6.7727272727272725,
+     "encoded": 12.571428571428571
+    }
+   }
+  },
+  "E2": {
+   "fast_full": {
+    "Fixed 5 s window (baseline)": {
+     "det_rate": 1.0,
+     "fpr": 0.03428571428571429,
+     "lost_mean": 166.94736842105263
+    },
+    "Event window K=25, raw alarm": {
+     "det_rate": 1.0,
+     "fpr": 0.12571428571428572,
+     "lost_mean": 6.947368421052632
+    },
+    "Event window K=25 + EWMA/persistence (proposed)": {
+     "det_rate": 1.0,
+     "fpr": 0.045714285714285714,
+     "lost_mean": 10.105263157894736
+    }
+   },
+   "partial": {
+    "Fixed 5 s window (baseline)": {
+     "det_rate": 0.6521739130434783,
+     "fpr": 0.02857142857142857,
+     "lost_mean": 166.91304347826087
+    },
+    "Event window K=25, raw alarm": {
+     "det_rate": 1.0,
+     "fpr": 0.11428571428571428,
+     "lost_mean": 12.434782608695652
+    },
+    "Event window K=25 + EWMA/persistence (proposed)": {
+     "det_rate": 0.9130434782608695,
+     "fpr": 0.022857142857142857,
+     "lost_mean": 38.21739130434783
+    }
+   },
+   "slow_throttled": {
+    "Fixed 5 s window (baseline)": {
+     "det_rate": 1.0,
+     "fpr": 0.02857142857142857,
+     "lost_mean": 8.0
+    },
+    "Event window K=25, raw alarm": {
+     "det_rate": 1.0,
+     "fpr": 0.13714285714285715,
+     "lost_mean": 7.733333333333333
+    },
+    "Event window K=25 + EWMA/persistence (proposed)": {
+     "det_rate": 1.0,
+     "fpr": 0.04,
+     "lost_mean": 11.0
+    }
+   },
+   "delayed_start": {
+    "Fixed 5 s window (baseline)": {
+     "det_rate": 0.96,
+     "fpr": 0.04,
+     "lost_mean": 124.56
+    },
+    "Event window K=25, raw alarm": {
+     "det_rate": 1.0,
+     "fpr": 0.12,
+     "lost_mean": 4.8
+    },
+    "Event window K=25 + EWMA/persistence (proposed)": {
+     "det_rate": 1.0,
+     "fpr": 0.04,
+     "lost_mean": 14.72
+    }
+   },
+   "copy_delete": {
+    "Fixed 5 s window (baseline)": {
+     "det_rate": 1.0,
+     "fpr": 0.03428571428571429,
+     "lost_mean": 109.72727272727273
+    },
+    "Event window K=25, raw alarm": {
+     "det_rate": 1.0,
+     "fpr": 0.14285714285714285,
+     "lost_mean": 4.545454545454546
+    },
+    "Event window K=25 + EWMA/persistence (proposed)": {
+     "det_rate": 1.0,
+     "fpr": 0.05714285714285714,
+     "lost_mean": 6.7727272727272725
+    }
+   },
+   "encoded": {
+    "Fixed 5 s window (baseline)": {
+     "det_rate": 0.0,
+     "fpr": 0.04,
+     "lost_mean": 189.28571428571428
+    },
+    "Event window K=25, raw alarm": {
+     "det_rate": 0.6190476190476191,
+     "fpr": 0.09142857142857143,
+     "lost_mean": 122.47619047619048
+    },
+    "Event window K=25 + EWMA/persistence (proposed)": {
+     "det_rate": 0.19047619047619047,
+     "fpr": 0.05714285714285714,
+     "lost_mean": 176.71428571428572
+    }
+   }
+  },
+  "E4": {
+   "10": {
+    "det_rate": 1.0,
+    "fpr": 0.13142857142857142,
+    "lost_mean": 4.672,
+    "lost_median": 5.0
+   },
+   "25": {
+    "det_rate": 1.0,
+    "fpr": 0.06285714285714286,
+    "lost_mean": 10.848,
+    "lost_median": 11.0
+   },
+   "50": {
+    "det_rate": 1.0,
+    "fpr": 0.011428571428571429,
+    "lost_mean": 21.616,
+    "lost_median": 21.0
+   },
+   "100": {
+    "det_rate": 1.0,
+    "fpr": 0.005714285714285714,
+    "lost_mean": 43.088,
+    "lost_median": 44.0
+   }
+  }
+ },
+ {
+  "E1": {
+   "Fixed 5 s window (baseline)": {
+    "det_rate": 1.0,
+    "fpr": 0.043243243243243246,
+    "lost_mean": 97.4,
+    "lost_median": 109.0,
+    "delay_median": 4.536503961111748,
+    "per_benign": {
+     "editor": 0.17391304347826086,
+     "compiler": 0.05555555555555555,
+     "archiver": 0.0,
+     "media_export": 0.047619047619047616,
+     "backup_copy": 0.0,
+     "av_scan": 0.0,
+     "sync_client": 0.0,
+     "encrypted_backup": 0.0,
+     "file_vault": 0.09090909090909091
+    },
+    "per_ransom": {
+     "fast_full": 149.26315789473685,
+     "partial": 123.94736842105263,
+     "slow_throttled": 1.2105263157894737,
+     "delayed_start": 83.3,
+     "copy_delete": 109.45454545454545,
+     "encoded": 119.5625
+    }
+   },
+   "Event window K=25, raw alarm": {
+    "det_rate": 1.0,
+    "fpr": 0.17297297297297298,
+    "lost_mean": 6.391304347826087,
+    "lost_median": 7.0,
+    "delay_median": 0.2130536782744597,
+    "per_benign": {
+     "editor": 0.0,
+     "compiler": 0.5555555555555556,
+     "archiver": 0.0,
+     "media_export": 0.047619047619047616,
+     "backup_copy": 0.0,
+     "av_scan": 0.0,
+     "sync_client": 0.0,
+     "encrypted_backup": 0.0,
+     "file_vault": 0.9545454545454546
+    },
+    "per_ransom": {
+     "fast_full": 7.2631578947368425,
+     "partial": 8.157894736842104,
+     "slow_throttled": 7.526315789473684,
+     "delayed_start": 3.5,
+     "copy_delete": 4.409090909090909,
+     "encoded": 8.25
+    }
+   },
+   "Event window K=25 + EWMA/persistence (proposed)": {
+    "det_rate": 1.0,
+    "fpr": 0.0918918918918919,
+    "lost_mean": 10.617391304347827,
+    "lost_median": 11.0,
+    "delay_median": 0.40821941518334387,
+    "per_benign": {
+     "editor": 0.0,
+     "compiler": 0.0,
+     "archiver": 0.0,
+     "media_export": 0.0,
+     "backup_copy": 0.0,
+     "av_scan": 0.0,
+     "sync_client": 0.0,
+     "encrypted_backup": 0.0,
+     "file_vault": 0.7727272727272727
+    },
+    "per_ransom": {
+     "fast_full": 10.526315789473685,
+     "partial": 11.947368421052632,
+     "slow_throttled": 10.894736842105264,
+     "delayed_start": 12.15,
+     "copy_delete": 6.545454545454546,
+     "encoded": 12.5
+    }
+   },
+   "Proposed without pairing features (ablation)": {
+    "det_rate": 1.0,
+    "fpr": 0.05945945945945946,
+    "lost_mean": 10.869565217391305,
+    "lost_median": 11.0,
+    "delay_median": 0.4384779781797264,
+    "per_benign": {
+     "editor": 0.0,
+     "compiler": 0.05555555555555555,
+     "archiver": 0.0,
+     "media_export": 0.0,
+     "backup_copy": 0.0,
+     "av_scan": 0.0,
+     "sync_client": 0.0,
+     "encrypted_backup": 0.0,
+     "file_vault": 0.45454545454545453
+    },
+    "per_ransom": {
+     "fast_full": 10.526315789473685,
+     "partial": 11.947368421052632,
+     "slow_throttled": 10.894736842105264,
+     "delayed_start": 13.6,
+     "copy_delete": 6.545454545454546,
+     "encoded": 12.5
+    }
+   }
+  },
+  "E2": {
+   "fast_full": {
+    "Fixed 5 s window (baseline)": {
+     "det_rate": 1.0,
+     "fpr": 0.032432432432432434,
+     "lost_mean": 149.26315789473685
+    },
+    "Event window K=25, raw alarm": {
+     "det_rate": 1.0,
+     "fpr": 0.16756756756756758,
+     "lost_mean": 7.2631578947368425
+    },
+    "Event window K=25 + EWMA/persistence (proposed)": {
+     "det_rate": 1.0,
+     "fpr": 0.0918918918918919,
+     "lost_mean": 10.526315789473685
+    }
+   },
+   "partial": {
+    "Fixed 5 s window (baseline)": {
+     "det_rate": 0.9473684210526315,
+     "fpr": 0.02702702702702703,
+     "lost_mean": 123.94736842105263
+    },
+    "Event window K=25, raw alarm": {
+     "det_rate": 1.0,
+     "fpr": 0.11351351351351352,
+     "lost_mean": 10.947368421052632
+    },
+    "Event window K=25 + EWMA/persistence (proposed)": {
+     "det_rate": 1.0,
+     "fpr": 0.02702702702702703,
+     "lost_mean": 24.105263157894736
+    }
+   },
+   "slow_throttled": {
+    "Fixed 5 s window (baseline)": {
+     "det_rate": 0.631578947368421,
+     "fpr": 0.0918918918918919,
+     "lost_mean": 109.3157894736842
+    },
+    "Event window K=25, raw alarm": {
+     "det_rate": 1.0,
+     "fpr": 0.16216216216216217,
+     "lost_mean": 7.526315789473684
+    },
+    "Event window K=25 + EWMA/persistence (proposed)": {
+     "det_rate": 1.0,
+     "fpr": 0.0972972972972973,
+     "lost_mean": 11.210526315789474
+    }
+   },
+   "delayed_start": {
+    "Fixed 5 s window (baseline)": {
+     "det_rate": 1.0,
+     "fpr": 0.043243243243243246,
+     "lost_mean": 128.55
+    },
+    "Event window K=25, raw alarm": {
+     "det_rate": 1.0,
+     "fpr": 0.16216216216216217,
+     "lost_mean": 4.6
+    },
+    "Event window K=25 + EWMA/persistence (proposed)": {
+     "det_rate": 1.0,
+     "fpr": 0.07567567567567568,
+     "lost_mean": 14.35
+    }
+   },
+   "copy_delete": {
+    "Fixed 5 s window (baseline)": {
+     "det_rate": 1.0,
+     "fpr": 0.032432432432432434,
+     "lost_mean": 109.45454545454545
+    },
+    "Event window K=25, raw alarm": {
+     "det_rate": 1.0,
+     "fpr": 0.16756756756756758,
+     "lost_mean": 4.409090909090909
+    },
+    "Event window K=25 + EWMA/persistence (proposed)": {
+     "det_rate": 1.0,
+     "fpr": 0.08648648648648649,
+     "lost_mean": 6.545454545454546
+    }
+   },
+   "encoded": {
+    "Fixed 5 s window (baseline)": {
+     "det_rate": 0.0,
+     "fpr": 0.03783783783783784,
+     "lost_mean": 149.0
+    },
+    "Event window K=25, raw alarm": {
+     "det_rate": 0.25,
+     "fpr": 0.12972972972972974,
+     "lost_mean": 126.5
+    },
+    "Event window K=25 + EWMA/persistence (proposed)": {
+     "det_rate": 0.0,
+     "fpr": 0.10810810810810811,
+     "lost_mean": 149.0
+    }
+   }
+  },
+  "E4": {
+   "10": {
+    "det_rate": 1.0,
+    "fpr": 0.16756756756756758,
+    "lost_mean": 4.356521739130435,
+    "lost_median": 4.0
+   },
+   "25": {
+    "det_rate": 1.0,
+    "fpr": 0.0918918918918919,
+    "lost_mean": 10.617391304347827,
+    "lost_median": 11.0
+   },
+   "50": {
+    "det_rate": 1.0,
+    "fpr": 0.032432432432432434,
+    "lost_mean": 21.2,
+    "lost_median": 22.0
+   },
+   "100": {
+    "det_rate": 1.0,
+    "fpr": 0.010810810810810811,
+    "lost_mean": 42.62608695652174,
+    "lost_median": 44.0
+   }
+  }
+ },
+ {
+  "E1": {
+   "Fixed 5 s window (baseline)": {
+    "det_rate": 1.0,
+    "fpr": 0.021505376344086023,
+    "lost_mean": 105.32456140350877,
+    "lost_median": 115.0,
+    "delay_median": 4.756341874997819,
+    "per_benign": {
+     "editor": 0.14285714285714285,
+     "compiler": 0.0,
+     "archiver": 0.0,
+     "media_export": 0.0,
+     "backup_copy": 0.0,
+     "av_scan": 0.0,
+     "sync_client": 0.0,
+     "encrypted_backup": 0.0,
+     "file_vault": 0.0625
+    },
+    "per_ransom": {
+     "fast_full": 178.10526315789474,
+     "partial": 122.9,
+     "slow_throttled": 1.0588235294117647,
+     "delayed_start": 82.66666666666667,
+     "copy_delete": 110.05555555555556,
+     "encoded": 127.89473684210526
+    }
+   },
+   "Event window K=25, raw alarm": {
+    "det_rate": 1.0,
+    "fpr": 0.11827956989247312,
+    "lost_mean": 6.333333333333333,
+    "lost_median": 7.0,
+    "delay_median": 0.24441616770664037,
+    "per_benign": {
+     "editor": 0.0,
+     "compiler": 0.5263157894736842,
+     "archiver": 0.0,
+     "media_export": 0.0,
+     "backup_copy": 0.0,
+     "av_scan": 0.0,
+     "sync_client": 0.0,
+     "encrypted_backup": 0.0,
+     "file_vault": 0.75
+    },
+    "per_ransom": {
+     "fast_full": 6.947368421052632,
+     "partial": 8.5,
+     "slow_throttled": 6.764705882352941,
+     "delayed_start": 3.380952380952381,
+     "copy_delete": 4.222222222222222,
+     "encoded": 8.31578947368421
+    }
+   },
+   "Event window K=25 + EWMA/persistence (proposed)": {
+    "det_rate": 1.0,
+    "fpr": 0.053763440860215055,
+    "lost_mean": 10.74561403508772,
+    "lost_median": 11.0,
+    "delay_median": 0.4430268918336474,
+    "per_benign": {
+     "editor": 0.0,
+     "compiler": 0.10526315789473684,
+     "archiver": 0.0,
+     "media_export": 0.0,
+     "backup_copy": 0.0,
+     "av_scan": 0.0,
+     "sync_client": 0.0,
+     "encrypted_backup": 0.0,
+     "file_vault": 0.5
+    },
+    "per_ransom": {
+     "fast_full": 10.368421052631579,
+     "partial": 12.55,
+     "slow_throttled": 10.0,
+     "delayed_start": 12.0,
+     "copy_delete": 6.388888888888889,
+     "encoded": 12.631578947368421
+    }
+   },
+   "Proposed without pairing features (ablation)": {
+    "det_rate": 1.0,
+    "fpr": 0.04838709677419355,
+    "lost_mean": 10.833333333333334,
+    "lost_median": 11.0,
+    "delay_median": 0.4430268918336474,
+    "per_benign": {
+     "editor": 0.0,
+     "compiler": 0.21052631578947367,
+     "archiver": 0.0,
+     "media_export": 0.0,
+     "backup_copy": 0.0,
+     "av_scan": 0.0,
+     "sync_client": 0.0,
+     "encrypted_backup": 0.0,
+     "file_vault": 0.3125
+    },
+    "per_ransom": {
+     "fast_full": 10.368421052631579,
+     "partial": 12.55,
+     "slow_throttled": 10.0,
+     "delayed_start": 12.476190476190476,
+     "copy_delete": 6.388888888888889,
+     "encoded": 12.631578947368421
+    }
+   }
+  },
+  "E2": {
+   "fast_full": {
+    "Fixed 5 s window (baseline)": {
+     "det_rate": 1.0,
+     "fpr": 0.021505376344086023,
+     "lost_mean": 178.10526315789474
+    },
+    "Event window K=25, raw alarm": {
+     "det_rate": 1.0,
+     "fpr": 0.11290322580645161,
+     "lost_mean": 6.947368421052632
+    },
+    "Event window K=25 + EWMA/persistence (proposed)": {
+     "det_rate": 1.0,
+     "fpr": 0.043010752688172046,
+     "lost_mean": 10.368421052631579
+    }
+   },
+   "partial": {
+    "Fixed 5 s window (baseline)": {
+     "det_rate": 0.95,
+     "fpr": 0.010752688172043012,
+     "lost_mean": 122.9
+    },
+    "Event window K=25, raw alarm": {
+     "det_rate": 1.0,
+     "fpr": 0.08602150537634409,
+     "lost_mean": 13.85
+    },
+    "Event window K=25 + EWMA/persistence (proposed)": {
+     "det_rate": 1.0,
+     "fpr": 0.026881720430107527,
+     "lost_mean": 36.15
+    }
+   },
+   "slow_throttled": {
+    "Fixed 5 s window (baseline)": {
+     "det_rate": 1.0,
+     "fpr": 0.03225806451612903,
+     "lost_mean": 5.294117647058823
+    },
+    "Event window K=25, raw alarm": {
+     "det_rate": 1.0,
+     "fpr": 0.11827956989247312,
+     "lost_mean": 7.0
+    },
+    "Event window K=25 + EWMA/persistence (proposed)": {
+     "det_rate": 1.0,
+     "fpr": 0.043010752688172046,
+     "lost_mean": 10.235294117647058
+    }
+   },
+   "delayed_start": {
+    "Fixed 5 s window (baseline)": {
+     "det_rate": 1.0,
+     "fpr": 0.026881720430107527,
+     "lost_mean": 105.14285714285714
+    },
+    "Event window K=25, raw alarm": {
+     "det_rate": 1.0,
+     "fpr": 0.11290322580645161,
+     "lost_mean": 5.0
+    },
+    "Event window K=25 + EWMA/persistence (proposed)": {
+     "det_rate": 1.0,
+     "fpr": 0.026881720430107527,
+     "lost_mean": 15.904761904761905
+    }
+   },
+   "copy_delete": {
+    "Fixed 5 s window (baseline)": {
+     "det_rate": 1.0,
+     "fpr": 0.016129032258064516,
+     "lost_mean": 110.05555555555556
+    },
+    "Event window K=25, raw alarm": {
+     "det_rate": 1.0,
+     "fpr": 0.11827956989247312,
+     "lost_mean": 4.222222222222222
+    },
+    "Event window K=25 + EWMA/persistence (proposed)": {
+     "det_rate": 1.0,
+     "fpr": 0.05913978494623656,
+     "lost_mean": 6.388888888888889
+    }
+   },
+   "encoded": {
+    "Fixed 5 s window (baseline)": {
+     "det_rate": 0.0,
+     "fpr": 0.021505376344086023,
+     "lost_mean": 173.26315789473685
+    },
+    "Event window K=25, raw alarm": {
+     "det_rate": 0.631578947368421,
+     "fpr": 0.06451612903225806,
+     "lost_mean": 83.73684210526316
+    },
+    "Event window K=25 + EWMA/persistence (proposed)": {
+     "det_rate": 0.15789473684210525,
+     "fpr": 0.04838709677419355,
+     "lost_mean": 151.1578947368421
+    }
+   }
+  },
+  "E4": {
+   "10": {
+    "det_rate": 1.0,
+    "fpr": 0.12365591397849462,
+    "lost_mean": 4.43859649122807,
+    "lost_median": 5.0
+   },
+   "25": {
+    "det_rate": 1.0,
+    "fpr": 0.053763440860215055,
+    "lost_mean": 10.74561403508772,
+    "lost_median": 11.0
+   },
+   "50": {
+    "det_rate": 1.0,
+    "fpr": 0.010752688172043012,
+    "lost_mean": 21.69298245614035,
+    "lost_median": 23.0
+   },
+   "100": {
+    "det_rate": 1.0,
+    "fpr": 0.005376344086021506,
+    "lost_mean": 43.58771929824562,
+    "lost_median": 46.0
+   }
+  }
+ },
+ {
+  "E1": {
+   "Fixed 5 s window (baseline)": {
+    "det_rate": 1.0,
+    "fpr": 0.028409090909090908,
+    "lost_mean": 99.5241935483871,
+    "lost_median": 111.0,
+    "delay_median": 4.507681886852029,
+    "per_benign": {
+     "editor": 0.058823529411764705,
+     "compiler": 0.0,
+     "archiver": 0.0,
+     "media_export": 0.0,
+     "backup_copy": 0.0,
+     "av_scan": 0.0,
+     "sync_client": 0.0,
+     "encrypted_backup": 0.0,
+     "file_vault": 0.2
+    },
+    "per_ransom": {
+     "fast_full": 166.8181818181818,
+     "partial": 124.4,
+     "slow_throttled": 1.1176470588235294,
+     "delayed_start": 47.8,
+     "copy_delete": 109.6086956521739,
+     "encoded": 122.13636363636364
+    }
+   },
+   "Event window K=25, raw alarm": {
+    "det_rate": 1.0,
+    "fpr": 0.1534090909090909,
+    "lost_mean": 6.467741935483871,
+    "lost_median": 6.0,
+    "delay_median": 0.22770128774994208,
+    "per_benign": {
+     "editor": 0.0,
+     "compiler": 0.3888888888888889,
+     "archiver": 0.0,
+     "media_export": 0.0,
+     "backup_copy": 0.0,
+     "av_scan": 0.0,
+     "sync_client": 0.0,
+     "encrypted_backup": 0.0,
+     "file_vault": 1.0
+    },
+    "per_ransom": {
+     "fast_full": 6.909090909090909,
+     "partial": 8.45,
+     "slow_throttled": 6.176470588235294,
+     "delayed_start": 4.05,
+     "copy_delete": 4.695652173913044,
+     "encoded": 8.5
+    }
+   },
+   "Event window K=25 + EWMA/persistence (proposed)": {
+    "det_rate": 1.0,
+    "fpr": 0.11363636363636363,
+    "lost_mean": 10.39516129032258,
+    "lost_median": 10.0,
+    "delay_median": 0.43001952526851994,
+    "per_benign": {
+     "editor": 0.0,
+     "compiler": 0.05555555555555555,
+     "archiver": 0.0,
+     "media_export": 0.0,
+     "backup_copy": 0.0,
+     "av_scan": 0.0,
+     "sync_client": 0.0,
+     "encrypted_backup": 0.0,
+     "file_vault": 0.95
+    },
+    "per_ransom": {
+     "fast_full": 10.0,
+     "partial": 12.7,
+     "slow_throttled": 9.0,
+     "delayed_start": 11.65,
+     "copy_delete": 6.739130434782608,
+     "encoded": 12.454545454545455
+    }
+   },
+   "Proposed without pairing features (ablation)": {
+    "det_rate": 1.0,
+    "fpr": 0.06818181818181818,
+    "lost_mean": 10.637096774193548,
+    "lost_median": 11.0,
+    "delay_median": 0.43944190783550185,
+    "per_benign": {
+     "editor": 0.0,
+     "compiler": 0.05555555555555555,
+     "archiver": 0.0,
+     "media_export": 0.0,
+     "backup_copy": 0.0,
+     "av_scan": 0.0,
+     "sync_client": 0.0,
+     "encrypted_backup": 0.0,
+     "file_vault": 0.55
+    },
+    "per_ransom": {
+     "fast_full": 10.0,
+     "partial": 12.7,
+     "slow_throttled": 9.0,
+     "delayed_start": 13.15,
+     "copy_delete": 6.739130434782608,
+     "encoded": 12.454545454545455
+    }
+   }
+  },
+  "E2": {
+   "fast_full": {
+    "Fixed 5 s window (baseline)": {
+     "det_rate": 1.0,
+     "fpr": 0.03409090909090909,
+     "lost_mean": 166.8181818181818
+    },
+    "Event window K=25, raw alarm": {
+     "det_rate": 1.0,
+     "fpr": 0.1590909090909091,
+     "lost_mean": 6.909090909090909
+    },
+    "Event window K=25 + EWMA/persistence (proposed)": {
+     "det_rate": 1.0,
+     "fpr": 0.11363636363636363,
+     "lost_mean": 10.0
+    }
+   },
+   "partial": {
+    "Fixed 5 s window (baseline)": {
+     "det_rate": 0.35,
+     "fpr": 0.011363636363636364,
+     "lost_mean": 156.05
+    },
+    "Event window K=25, raw alarm": {
+     "det_rate": 1.0,
+     "fpr": 0.13068181818181818,
+     "lost_mean": 11.3
+    },
+    "Event window K=25 + EWMA/persistence (proposed)": {
+     "det_rate": 1.0,
+     "fpr": 0.0625,
+     "lost_mean": 21.75
+    }
+   },
+   "slow_throttled": {
+    "Fixed 5 s window (baseline)": {
+     "det_rate": 0.35294117647058826,
+     "fpr": 0.0625,
+     "lost_mean": 152.2941176470588
+    },
+    "Event window K=25, raw alarm": {
+     "det_rate": 1.0,
+     "fpr": 0.1534090909090909,
+     "lost_mean": 6.294117647058823
+    },
+    "Event window K=25 + EWMA/persistence (proposed)": {
+     "det_rate": 1.0,
+     "fpr": 0.11363636363636363,
+     "lost_mean": 9.588235294117647
+    }
+   },
+   "delayed_start": {
+    "Fixed 5 s window (baseline)": {
+     "det_rate": 0.8,
+     "fpr": 0.022727272727272728,
+     "lost_mean": 114.2
+    },
+    "Event window K=25, raw alarm": {
+     "det_rate": 1.0,
+     "fpr": 0.1534090909090909,
+     "lost_mean": 4.05
+    },
+    "Event window K=25 + EWMA/persistence (proposed)": {
+     "det_rate": 1.0,
+     "fpr": 0.0625,
+     "lost_mean": 13.15
+    }
+   },
+   "copy_delete": {
+    "Fixed 5 s window (baseline)": {
+     "det_rate": 1.0,
+     "fpr": 0.028409090909090908,
+     "lost_mean": 109.6086956521739
+    },
+    "Event window K=25, raw alarm": {
+     "det_rate": 1.0,
+     "fpr": 0.1534090909090909,
+     "lost_mean": 4.695652173913044
+    },
+    "Event window K=25 + EWMA/persistence (proposed)": {
+     "det_rate": 1.0,
+     "fpr": 0.11363636363636363,
+     "lost_mean": 6.739130434782608
+    }
+   },
+   "encoded": {
+    "Fixed 5 s window (baseline)": {
+     "det_rate": 0.0,
+     "fpr": 0.03409090909090909,
+     "lost_mean": 169.95454545454547
+    },
+    "Event window K=25, raw alarm": {
+     "det_rate": 0.5909090909090909,
+     "fpr": 0.11931818181818182,
+     "lost_mean": 86.45454545454545
+    },
+    "Event window K=25 + EWMA/persistence (proposed)": {
+     "det_rate": 0.2727272727272727,
+     "fpr": 0.11363636363636363,
+     "lost_mean": 132.13636363636363
+    }
+   }
+  },
+  "E4": {
+   "10": {
+    "det_rate": 1.0,
+    "fpr": 0.1590909090909091,
+    "lost_mean": 4.379032258064516,
+    "lost_median": 4.0
+   },
+   "25": {
+    "det_rate": 1.0,
+    "fpr": 0.11363636363636363,
+    "lost_mean": 10.39516129032258,
+    "lost_median": 10.0
+   },
+   "50": {
+    "det_rate": 1.0,
+    "fpr": 0.045454545454545456,
+    "lost_mean": 21.0,
+    "lost_median": 21.5
+   },
+   "100": {
+    "det_rate": 1.0,
+    "fpr": 0.017045454545454544,
+    "lost_mean": 42.185483870967744,
+    "lost_median": 43.0
+   }
+  }
+ },
+ {
+  "E1": {
+   "Fixed 5 s window (baseline)": {
+    "det_rate": 0.9915966386554622,
+    "fpr": 0.03867403314917127,
+    "lost_mean": 94.3529411764706,
+    "lost_median": 111.0,
+    "delay_median": 4.961031603338963,
+    "per_benign": {
+     "editor": 0.047619047619047616,
+     "compiler": 0.0,
+     "archiver": 0.0,
+     "media_export": 0.09523809523809523,
+     "backup_copy": 0.0,
+     "av_scan": 0.0,
+     "sync_client": 0.0,
+     "encrypted_backup": 0.0,
+     "file_vault": 0.17391304347826086
+    },
+    "per_ransom": {
+     "fast_full": 157.5,
+     "partial": 125.8695652173913,
+     "slow_throttled": 1.263157894736842,
+     "delayed_start": 48.333333333333336,
+     "copy_delete": 108.48,
+     "encoded": 126.1
+    }
+   },
+   "Event window K=25, raw alarm": {
+    "det_rate": 1.0,
+    "fpr": 0.14917127071823205,
+    "lost_mean": 6.34453781512605,
+    "lost_median": 6.0,
+    "delay_median": 0.24240375136021194,
+    "per_benign": {
+     "editor": 0.0,
+     "compiler": 0.38461538461538464,
+     "archiver": 0.0,
+     "media_export": 0.0,
+     "backup_copy": 0.0,
+     "av_scan": 0.0,
+     "sync_client": 0.0,
+     "encrypted_backup": 0.0,
+     "file_vault": 0.9565217391304348
+    },
+    "per_ransom": {
+     "fast_full": 6.928571428571429,
+     "partial": 8.173913043478262,
+     "slow_throttled": 6.842105263157895,
+     "delayed_start": 3.3333333333333335,
+     "copy_delete": 4.24,
+     "encoded": 8.7
+    }
+   },
+   "Event window K=25 + EWMA/persistence (proposed)": {
+    "det_rate": 1.0,
+    "fpr": 0.1270718232044199,
+    "lost_mean": 10.504201680672269,
+    "lost_median": 11.0,
+    "delay_median": 0.4441866138300543,
+    "per_benign": {
+     "editor": 0.0,
+     "compiler": 0.07692307692307693,
+     "archiver": 0.0,
+     "media_export": 0.0,
+     "backup_copy": 0.0,
+     "av_scan": 0.0,
+     "sync_client": 0.0,
+     "encrypted_backup": 0.0,
+     "file_vault": 0.9565217391304348
+    },
+    "per_ransom": {
+     "fast_full": 10.0,
+     "partial": 12.304347826086957,
+     "slow_throttled": 10.210526315789474,
+     "delayed_start": 12.444444444444445,
+     "copy_delete": 6.24,
+     "encoded": 12.65
+    }
+   },
+   "Proposed without pairing features (ablation)": {
+    "det_rate": 1.0,
+    "fpr": 0.12154696132596685,
+    "lost_mean": 10.571428571428571,
+    "lost_median": 11.0,
+    "delay_median": 0.4461967352431184,
+    "per_benign": {
+     "editor": 0.0,
+     "compiler": 0.07692307692307693,
+     "archiver": 0.0,
+     "media_export": 0.0,
+     "backup_copy": 0.0,
+     "av_scan": 0.0,
+     "sync_client": 0.0,
+     "encrypted_backup": 0.0,
+     "file_vault": 0.9130434782608695
+    },
+    "per_ransom": {
+     "fast_full": 10.0,
+     "partial": 12.304347826086957,
+     "slow_throttled": 10.210526315789474,
+     "delayed_start": 12.88888888888889,
+     "copy_delete": 6.24,
+     "encoded": 12.65
+    }
+   }
+  },
+  "E2": {
+   "fast_full": {
+    "Fixed 5 s window (baseline)": {
+     "det_rate": 1.0,
+     "fpr": 0.027624309392265192,
+     "lost_mean": 157.5
+    },
+    "Event window K=25, raw alarm": {
+     "det_rate": 1.0,
+     "fpr": 0.14917127071823205,
+     "lost_mean": 6.928571428571429
+    },
+    "Event window K=25 + EWMA/persistence (proposed)": {
+     "det_rate": 1.0,
+     "fpr": 0.12154696132596685,
+     "lost_mean": 10.0
+    }
+   },
+   "partial": {
+    "Fixed 5 s window (baseline)": {
+     "det_rate": 0.4782608695652174,
+     "fpr": 0.016574585635359115,
+     "lost_mean": 151.6086956521739
+    },
+    "Event window K=25, raw alarm": {
+     "det_rate": 1.0,
+     "fpr": 0.13812154696132597,
+     "lost_mean": 13.565217391304348
+    },
+    "Event window K=25 + EWMA/persistence (proposed)": {
+     "det_rate": 1.0,
+     "fpr": 0.06077348066298342,
+     "lost_mean": 24.869565217391305
+    }
+   },
+   "slow_throttled": {
+    "Fixed 5 s window (baseline)": {
+     "det_rate": 1.0,
+     "fpr": 0.11049723756906077,
+     "lost_mean": 13.052631578947368
+    },
+    "Event window K=25, raw alarm": {
+     "det_rate": 1.0,
+     "fpr": 0.143646408839779,
+     "lost_mean": 6.842105263157895
+    },
+    "Event window K=25 + EWMA/persistence (proposed)": {
+     "det_rate": 1.0,
+     "fpr": 0.11602209944751381,
+     "lost_mean": 10.210526315789474
+    }
+   },
+   "delayed_start": {
+    "Fixed 5 s window (baseline)": {
+     "det_rate": 1.0,
+     "fpr": 0.03867403314917127,
+     "lost_mean": 117.16666666666667
+    },
+    "Event window K=25, raw alarm": {
+     "det_rate": 1.0,
+     "fpr": 0.15469613259668508,
+     "lost_mean": 4.944444444444445
+    },
+    "Event window K=25 + EWMA/persistence (proposed)": {
+     "det_rate": 1.0,
+     "fpr": 0.11049723756906077,
+     "lost_mean": 14.38888888888889
+    }
+   },
+   "copy_delete": {
+    "Fixed 5 s window (baseline)": {
+     "det_rate": 1.0,
+     "fpr": 0.027624309392265192,
+     "lost_mean": 108.48
+    },
+    "Event window K=25, raw alarm": {
+     "det_rate": 1.0,
+     "fpr": 0.15469613259668508,
+     "lost_mean": 4.24
+    },
+    "Event window K=25 + EWMA/persistence (proposed)": {
+     "det_rate": 1.0,
+     "fpr": 0.12154696132596685,
+     "lost_mean": 6.24
+    }
+   },
+   "encoded": {
+    "Fixed 5 s window (baseline)": {
+     "det_rate": 0.05,
+     "fpr": 0.04419889502762431,
+     "lost_mean": 182.55
+    },
+    "Event window K=25, raw alarm": {
+     "det_rate": 0.5,
+     "fpr": 0.1270718232044199,
+     "lost_mean": 139.65
+    },
+    "Event window K=25 + EWMA/persistence (proposed)": {
+     "det_rate": 0.05,
+     "fpr": 0.12154696132596685,
+     "lost_mean": 176.5
+    }
+   }
+  },
+  "E4": {
+   "10": {
+    "det_rate": 1.0,
+    "fpr": 0.16022099447513813,
+    "lost_mean": 4.3277310924369745,
+    "lost_median": 4.0
+   },
+   "25": {
+    "det_rate": 1.0,
+    "fpr": 0.1270718232044199,
+    "lost_mean": 10.504201680672269,
+    "lost_median": 11.0
+   },
+   "50": {
+    "det_rate": 1.0,
+    "fpr": 0.07734806629834254,
+    "lost_mean": 21.277310924369747,
+    "lost_median": 22.0
+   },
+   "100": {
+    "det_rate": 1.0,
+    "fpr": 0.049723756906077346,
+    "lost_mean": 42.705882352941174,
+    "lost_median": 45.0
+   }
+  }
+ }
+]
