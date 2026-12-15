@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+node_modules/
+.DS_Store
+Thumbs.db
+paper_data.json
+Ransomware_Early_Detection_IEEE.docx
